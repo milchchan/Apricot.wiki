@@ -10,7 +10,7 @@
 ### 2. インストールと起動方法は？
 Apricot 5.0以上の実行には.NET Framework 4以上が必要です。下のリンクからインストールして下さい。尚、これらのコンポーネントはWindows Updateで入手することも出来ます。
 
-Microsoft .NET Framework 4:
+Microsoft .NET Framework 4:  
 [.NET Framework 4のページへ](http://www.microsoft.com/downloads/details.aspx?familyid=0A391ABD-25C1-4FC0-919F-B21F31AB88B7&displaylang=ja)
 
 あとは、「Apricot.exe」をダブルクリックするなどして起動します。
