@@ -29,13 +29,13 @@ Apricot.exeファイルのフォルダ内にある「Scripts」フォルダを�
 Apricotのコンテキストメニューから「オプション」→「ドロップシャドウを有効化する」にチェックが付いている場合はクリックしてチェックを外します。
 ### 4. フォント、文字サイズ、行間の変更方法は？
 フォント、文字サイズ、行間の変更は、「Apricot.exe」があるフォルダ内の「Apricot.exe.config」をテキストエディタで編集して頂く事で変更可能です。
-1. 「Apricot.exe.config」中で、下のような箇所を見つけ出します。
-`<add key="FontFamily" value="Tahoma" />`
-2. "Tahoma"という箇所を任意のフォント名にするとフォントが変更できます。
-例: フォントを"Arial"に変更
-`<add key="FontFamily" value="Arial" />`
-他にも、フォントサイズを変更する倍はFontSizeのvalue、行間を変更する場合はLineHeightのvalue、バルーン(ふきだし)の幅はLineLengthのvalueの値を編集すると変更出来ます。
-尚、LineLengthは1行あたりのテキストの長さです。
+
+1. 「Apricot.exe.config」中で、下のような箇所を見つけ出します。  
+`<add key="FontFamily" value="Tahoma" />`  
+2. "Tahoma"という箇所を任意のフォント名にするとフォントが変更できます。  
+例: フォントを"Arial"に変更  
+`<add key="FontFamily" value="Arial" />`  
+他にも、フォントサイズを変更する倍はFontSizeのvalue、行間を変更する場合はLineHeightのvalue、バルーン(ふきだし)の幅はLineLengthのvalueの値を編集すると変更出来ます。尚、LineLengthは1行あたりのテキストの長さです。
 ### 5. キャラクターを変更するには？
 キャラクターを変更するには、キャラクターを右クリックして表示されるコンテクストメニューから「キャラクター」を選択して、そこから変更したいキャラクター名を選択することで可能です。
 または、「(Apricot.exeがあるフォルダ)￥Characters￥」に変更したいキャラクターのフォルダを、Apricotを起動して表示さ れているキャラクターに対してドラッグ&ドロップすると変更することが出来ます。
