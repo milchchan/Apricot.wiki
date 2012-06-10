@@ -18,17 +18,17 @@ Microsoft .NET Framework 4:
 ### 3. パフォーマンスを改善するには？
 ビデオカード(GPU)が古い場合やネットブックをお使いの方や、GPUと相性が合わない時にフレーム落ちなどが発生する場合があります。その際は下記の方法の何れか、またはすべてをお試しください。
 
-    ソフトウェアレンダリングを有効にする
+#### ソフトウェアレンダリングを有効にする
 
 Apricot.exeファイルのフォルダ内にある「Scripts」フォルダを開きます。「Scripts」フォルダにある「ForceSoftwareRendering.py.tmp」を「ForceSoftwareRendering.py」にリネームします。
 その後、Apricotを立ち上げるとソフトウェアレンダリングのみで描画するようになります。
 「ForceSoftwareRendering.py.tmp」→「ForceSoftwareRendering.py」
 
-    ドロップシャドウを無効にする
+#### ドロップシャドウを無効にする
 
 Apricotのコンテキストメニューから「オプション」→「ドロップシャドウを有効化する」にチェックが付いている場合はクリックしてチェックを外します。
 
-    Windows Vista以上をお使いの方はAeroを無効化する
+#### Windows Vista以上をお使いの方はAeroを無効化する
 
 ### 4. フォント、文字サイズ、行間の変更方法は？
 フォント、文字サイズ、行間の変更は、「Apricot.exe」があるフォルダ内の「Apricot.exe.config」をテキストエディタで編集して頂く事で変更可能です。
