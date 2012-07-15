@@ -1,2 +1,2 @@
 Welcome to the Apricot wiki!
-* [wiki/FAQ](FAQ)
+* [FAQ](wiki/FAQ)
