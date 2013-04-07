@@ -17,9 +17,9 @@ If you see any problem while launching the app, please check Trace.log file in t
 ### 3. How to improve performance?
 In case you are using old video cards (or GPUs) or netbooks,  you might see some frame drops during animation. Here is the tips which might help.
 
-* Enable software rendering
+* Enable software rendering  
 Open "Scripts" fonder which is in the folder enclosing Apricot.exe, and rename "ForceSoftwareRendering.py.tmp" to "ForceSoftwareRendering.py". The relaunch Apricot
-* Disable drop shadow
+* Disable drop shadow  
 From content menu in Apricot, select "Options" and see wether there is checkmark on "Enable Dropshadow". In case it's checked, uncheck it.
 * Disable Windows Aero If you are using Windows Vista or later.
 
