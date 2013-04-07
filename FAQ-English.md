@@ -5,27 +5,24 @@ Redistribution rule.
 * You are not allowed to change the binary of Apricot and redistribute or reprint it. You are allowed to redistribute or reprint Apricot without any change on the binary. In that case you must package your distribution in a way users can identify it as a different package from the original package.
 * You cannot redistribute any alpha or beta versions of Apricot binary. It is allowed to create your own Apricot characters and distribute them together with Apricot.exe file. In this case, delete the Cache folder (if it exists), copy and past Apricot.exe.config and Storage.sdf from the original archive to reset settings before distribution.
 
-### 2. インストールと起動方法は？
-Apricot 5.0以上の実行には.NET Framework 4以上が必要です。下のリンクからインストールして下さい。尚、これらのコンポーネントはWindows Updateで入手することも出来ます。
+### 2. Installation
+.NET Frameword 4 or later is necessary to run Apricot 5.0 or later. Please install from the following link. You can also get these components via Windows Update.
 
 Microsoft .NET Framework 4:  
-[.NET Framework 4のページへ](http://www.microsoft.com/downloads/details.aspx?familyid=0A391ABD-25C1-4FC0-919F-B21F31AB88B7&displaylang=ja)
+[.NET Framework 4](http://www.microsoft.com/downloads/details.aspx?familyid=0A391ABD-25C1-4FC0-919F-B21F31AB88B7&displaylang=ja)
 
-あとは、「Apricot.exe」をダブルクリックするなどして起動します。
-起動しない場合は、「Apricot.exe」があるフォルダに「Trace.log」というファイルが出来るはずなので、その内容をお問い合わせ頂けると助かります。
+Then, double click Apricot.exe to launch the app.
+If you see any problem while launching the app, please check Trace.log file in the folder where Apricot.exe exists, and send the content of the log to us.
 
-### 3. パフォーマンスを改善するには？
-ビデオカード(GPU)が古い場合やネットブックをお使いの方や、GPUと相性が合わない時にフレーム落ちなどが発生する場合があります。その際は下記の方法の何れか、またはすべてをお試しください。
+### 3. How to improve performance?
+In case you are using old video cards (or GPUs) or netbooks,  you might see some frame drops during animation. Here is the tips which might help.
 
-#### ソフトウェアレンダリングを有効にする
+* Enable software rendering
+Open "Scripts" fonder which is in the folder enclosing Apricot.exe, and rename "ForceSoftwareRendering.py.tmp" to "ForceSoftwareRendering.py". The relaunch Apricot
+* Disable drop shadow
+From content menu in Apricot, select "Options" and see wether there is checkmark on "Enable Dropshadow". In case it's checked, uncheck it.
+* Disable Windows Aero If you are using Windows Vista or later.
 
-Apricot.exeファイルのフォルダ内にある「Scripts」フォルダを開きます。「Scripts」フォルダにある「ForceSoftwareRendering.py.tmp」を「ForceSoftwareRendering.py」にリネームします。
-その後、Apricotを立ち上げるとソフトウェアレンダリングのみで描画するようになります。
-「ForceSoftwareRendering.py.tmp」→「ForceSoftwareRendering.py」
-
-#### ドロップシャドウを無効にする
-
-Apricotのコンテキストメニューから「オプション」→「ドロップシャドウを有効化する」にチェックが付いている場合はクリックしてチェックを外します。
 ### 4. フォント、文字サイズ、行間の変更方法は？
 フォント、文字サイズ、行間の変更は、「Apricot.exe」があるフォルダ内の「Apricot.exe.config」をテキストエディタで編集して頂く事で変更可能です。
 
