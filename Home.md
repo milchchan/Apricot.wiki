@@ -1,3 +1,3 @@
 Welcome to the Apricot wiki!
-* [FAQ](wiki/FAQ-日本語) FAQ 日本語
-* [FAQ](wiki/FAQ-English) FAQ 日本語
+* [FAQ](wiki/FAQ-日本語) 日本語
+* [FAQ](wiki/FAQ-English) English
