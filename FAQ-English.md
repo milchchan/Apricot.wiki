@@ -50,39 +50,38 @@ Find "Characters" folder under the folder enclosing "Apricot.exe". Add you chara
 Yes. It's OK. Delete the content after when Apricot is not running.
 "Cache" folder is used for caching images in RSS/Atom feed. Cached images are shown when latest headlines or key words are clicked.
 
-### 8. 新着のヘッドラインを任意に呼び出すには？
-新着のヘッドラインは、更新された時に表示される以外に任意に呼び出し表示させることも出来ます。
-方法は、キャラクターを右クリックし「新しい情報の取得」(日本語環境の場合。それ以外はUpdate)を選択し、しばらくすると(RSS/Atomファイルの取得が完了すると)新着のヘッドラインが表示されます。
+### 8. How to get latest headlines manually?
+No only upon refresh, you can get latest headlines anytime.
+Right click on the character and select "Update" then the headline will be shown (after fetching RSS/Atom feed done).
 
-### 9. RSS/Atomフィードの取得先を追加するには？
-OPML形式で記述されているSubscriptions.opml(デフォルト時)ファイルを編集して、取得先を追加、または削除することが出来ます。
+### 9. How to add RSS/Atom feed?
+You can add and remove feeds by editing Subscriptions.opml file (OPML format).
 
-### 10. Windows起動時にApricotを起動するには？
-WindowsのスタートメニューにあるスタートアップフォルダにApricot.exeのショートカットを追加すると出来ます。
+### 10. How to launch Apricot automatically upon Windows' launch?
+Add the shortcut to Apricot.exe to the startup folder in the Windows' start menu.
 
-### 11. 一時的に非表示にするには？
-Ctrlキーを押しながらF9を押すと非表示になります。もう一度同じ操作をすると表示されます。
+### 11. How to hide Apricot temporally?
+Hold Ctrl key and press F9 key. Do the same to show the Apricot.
 
-### 12. キャラクターを反転するには？
-Ctrlキーを押しながらキャラクターを左方向に動かすと、反転(ミラーリング)できます。戻すときは、Ctrlキーを押しながらキャラクターを右方向に動かします。
+### 12. How to revert (horizontally) the character?
+Hold Ctrl key and click and drag the character to left.
+Hold Ctrl key and click and drag the character to right to revert it back.
 
-### 13. 過去に取得したエントリを全文検索するには？
-クリップボードに検索したい文字列をコピーするなどします。次にコピーした文字がバルーンにリンクとなって表示されます。このリンクをクリックし詳細表示(インスペクタ)にします。インスペクタのコピーした文字のリンクをクリックすると検索が開始されます。
+### 13. How to search past entries?
+Copy a search keyword to the clip board. The copied keywords are shown in the balloon as a link. Click this link to open the inspector. In the inspector, click the link of the keyword, then search starts.
 
-### 14. 関連エントリを表示するには？
-新着のエントリの一覧がバルーンに表示されている状態で、一覧からエントリのタイトルをクリックし詳細表示(インスペクタ)にします。インスペクタのエントリのタイトルの横に赤色で「+<数字>」と表示されている場合、関連エントリがあることを示しています。
-関連エントリがある場合は、インスペクタのエントリのタイトルをCtrlキーを押しながらクリックすると、新たなに関連エントリの一覧が表示されます。
+### 14. How to show related entries?
+When new entry list is shown in the balloon, click an entry to open the inspector. If you see "+(number)" to the side of the entry's title, there are related entries to this entry.
+Hold Ctrl and click the entry's title, you can see the list of related entries.
 
-### 15. 言葉を覚えさせるには？
-1. クリップボードに覚えさせたい言葉をコピーするなどします。次にコピーした文字がバルーンにリンクとなって表示されます。このリンクをクリックし詳細表示(インスペクタ)にします。インスペクタのコピーした文字のリンクをCtrlキーを押しながらクリックします。
-2. 言葉の意味を問うバルーンが表示されていることを確認します。
-3. 言葉の意味の一覧から適当と思われるものをCtrlキーを押しながら選択すると言葉を覚えさせることが出来ます。(覚えたものは薄く表示されるようになります。)逆に、忘れさせるには薄く表示されたものをCtrlキーを押しながら選択すと出来ます。
+### 15. How to teach words to Apricot?
+1. Copy any words you want to teach to the clipboard. The copied phrase is shown in the balloon as a link. Click the link to show the inspector. In the inspector, hold Ctrl and click the link of the phrase.
+2. Ensure that Apricot is asking the meaning of the phrase in the blown.
+3. In the list of meanings, Ctrl + Click the one which is most appropriate. The taught phrase turned to translucent. If you want to discard the phrase, Ctrl + Click the phrase.
 
-### 16. Gmailの新着メールを通知させるには？
-Gmailの新着メールを通知させるには、Gmail用のスクリプトを実行します。
+### 16. How to make Apricot notify Gmail message arrival?
+1. Under the folder enclosing Apricot.exe, find "Script" folder. In the folder, rename "Gmail.py.tmp" to "Gmail.py".
+2. Right click the character on the desktop and open the context menu. In the context menu, select "Google" -> "Sign In" and then input username and password.
 
-1. 「Apricot.exe」があるフォルダ内の「Script」フォルダにある「Gmail.py.tmp」を「Gmail.py」にリネームします。
-2. キャラクターを右クリックして表示されるコンテキストメニューから、「Google」→「サインイン」を選択し、ユーザー名とパスワードを入力してください。
-
-### 17. Twitterのつぶやきを通知させるには？
-キャラクターを右クリックして表示されるコンテキストメニューから、「Twitter」→「サインイン」を選択し、あとは表示される指示に従ってください。
+### 17. Hot to make Apricot notify new tweets from Twitter?
+Right click on the character and open the context menu. In the context menu, select "Twitter" -> "Sign in", then follow the instruction shown.
