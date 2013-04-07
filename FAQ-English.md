@@ -26,7 +26,7 @@ From content menu in Apricot, select "Options" and see wether there is checkmark
 ### 4. How to change font family, font size, and line height?
 Font, font size, and line height can be changed by editing "Apricot.exe.config" file which is found under the same folder of Apricot.exe.
 
-1. In "Apricot.exe.config" file, find below part. 
+1. In "Apricot.exe.config" file, find below part.   
 `<add key="FontFamily" value="Tahoma" />`  
 2. Change font family name from "Tahoma" to your favorite font family like below example (to Arial).  
 `<add key="FontFamily" value="Arial" />`  
