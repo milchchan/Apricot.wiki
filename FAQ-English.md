@@ -1,12 +1,9 @@
-### 1. これはフリーソフト？
-はい、基本的にフリーソフトです。但し、イベントなどにて頒布したものについては有料になります。
-再配布に関しては以下のようになっております。
+### 1. Is this free?
+Yes, this is basically freeware, but we sell packages in some events.
+Redistribution rule.
 
-* バイナリを改変して、頒布または転載することができません。それ以外の場合は頒布または転載可能ですが、オリジナルのアーカイブファイルと区別が付く様にして下さい。
-* アルファ版やベータ版など、このソフトウェアがテスト公開バージョンの場合は、再配布できません。
-
-尚、別のキャラクターを作って、Apricot.exeファイルなどを同封して配布しても大丈夫です。
-配布される際は、「Cache」フォルダがあれば削除し、オリジナルのアーカイブ内に含まれる「Apricot.exe.config」と「Storage.sdf」をコピーすると設定を初期化して配布することが出来ます。
+* You are not allowed to change the binary of Apricot and redistribute or reprint it. You are allowed to redistribute or reprint Apricot without any change on the binary. In that case you must package your distribution in a way users can identify it as a different package from the original package.
+* You cannot redistribute any alpha or beta versions of Apricot binary. It is allowed to create your own Apricot characters and distribute them together with Apricot.exe file. In this case, delete the Cache folder (if it exists), copy and past Apricot.exe.config and Storage.sdf from the original archive to reset settings before distribution.
 
 ### 2. インストールと起動方法は？
 Apricot 5.0以上の実行には.NET Framework 4以上が必要です。下のリンクからインストールして下さい。尚、これらのコンポーネントはWindows Updateで入手することも出来ます。
