@@ -23,38 +23,32 @@ Open "Scripts" fonder which is in the folder enclosing Apricot.exe, and rename "
 From content menu in Apricot, select "Options" and see wether there is checkmark on "Enable Dropshadow". In case it's checked, uncheck it.
 * Disable Windows Aero If you are using Windows Vista or later.
 
-### 4. フォント、文字サイズ、行間の変更方法は？
-フォント、文字サイズ、行間の変更は、「Apricot.exe」があるフォルダ内の「Apricot.exe.config」をテキストエディタで編集して頂く事で変更可能です。
+### 4. How to change font family, font size, and line height?
+Font, font size, and line height can be changed by editing "Apricot.exe.config" file which is found under the same folder of Apricot.exe.
 
-1. 「Apricot.exe.config」中で、下のような箇所を見つけ出します。  
+1. In "Apricot.exe.config" file, find below part. 
 `<add key="FontFamily" value="Tahoma" />`  
-2. "Tahoma"という箇所を任意のフォント名にするとフォントが変更できます。  
-例: フォントを"Arial"に変更  
+2. Change font family name from "Tahoma" to your favorite font family like below example (to Arial).  
 `<add key="FontFamily" value="Arial" />`  
-他にも、フォントサイズを変更する倍はFontSizeのvalue、行間を変更する場合はLineHeightのvalue、バルーン(ふきだし)の幅はLineLengthのvalueの値を編集すると変更出来ます。尚、LineLengthは1行あたりのテキストの長さです。
+To change font size, find key name "FontSize" and change the value. Do the same for "LineHeight" for changing line height, and "LineLength" for the width of balloons.
 
-### 5. キャラクターを変更するには？
-キャラクターを変更するには、キャラクターを右クリックして表示されるコンテクストメニューから「キャラクター」を選択して、そこから変更したいキャラクター名を選択することで可能です。
-または、「(Apricot.exeがあるフォルダ)￥Characters￥」に変更したいキャラクターのフォルダを、Apricotを起動して表示さ れているキャラクターに対してドラッグ&ドロップすると変更することが出来ます。
+### 5. How to change character?
+To change character, right click on the character and open the context menu. In the context menu, select "Characters" and then pick up a name of character you want to change to.
+Another way is, first open "Characters" folder under the same folder enclosing Apricot.exe first. You see folders of available characters. Pick one of these character folders and drag & drop it over the character running on the desktop.
 
-### 6. キャラクターを追加するには？
-Apricot.exeがあるフォルダ内にあるCharacters(デフォルト)フォルダに、新しいキャラクターをコピーまたは移動してください。
+### 6. How to add character?
+Find "Characters" folder under the folder enclosing "Apricot.exe". Add you character's folder under this "Characters" folder.
 
-####iOS版のApricotにキャラクターを追加する方法
-1. Apricotのキャラクターの仕様に沿ったXMLファイルとリソース(画像など)を用意します。
-2. XMLファイルのimageタグやsoundタグのパスは、ファイル名だけにします。  (<image>Images\Foo.png</image>→<image>Foo.png</image>)
-3. iTunesのファイル共有を使用して、XMLファイルとリソース(フォルダの中のファイルだけ)を追加します。
-4. 同期します。
-5. Apricotを起動し、設定画面から目的のキャラクターに切り替えます。
+####How to add character to Apricot iOS app?
+1. Prepare XML file and resources (e.g. images). (Please follow Apricot Character Specification)
+2. Note that path of image and sound tags in the XML file will be only file names and not including any upper directories. (<image>Images\Foo.png</image>→<image>Foo.png</image>)
+3. Add XML file and resources using iTunes' File Sharing.
+4. Sync.
+5. Launch Apricot app and go to Settings, then change characters.
 
-#### 補足
-soundタグは音声を使用しない場合、削除しても構いません。
-#### ご注意
-ご自身でXMLを編集してキャラクターに追加することは、自己責任でお願いします。
-
-### 7. 「Cache」フォルダの中身は削除しても大丈夫？
-大丈夫です。削除する際は、Apricotを終了後削除して下さい。
-「Cache」フォルダは、RSS/Atomフィードに含まれる画像等をダウンロードする目的で使用されます。また、ダウンロードした画像ファイルは、新着のヘッドラインやキーワードをクリックした際に表示されます。
+### 7. Is it OK to delete the content under "Cache" folder?
+Yes. It's OK. Delete the content after when Apricot is not running.
+"Cache" folder is used for caching images in RSS/Atom feed. Cached images are shown when latest headlines or key words are clicked.
 
 ### 8. 新着のヘッドラインを任意に呼び出すには？
 新着のヘッドラインは、更新された時に表示される以外に任意に呼び出し表示させることも出来ます。
