@@ -1,5 +1,5 @@
 ### 概要
-Apricot でキャラクターを作るためのキャラクター記述言語、CHARML (Character Markup Language)の仕様をまとめてみました。キャラクターを作成する際の手助けとなれば幸いです。尚、この仕様は下記のApricotのプラットフォームとバージョンに対応するものです。  
+Apricot でキャラクターを作るためのキャラクター記述言語、CHARML (Character Markup Language)の仕様をまとめてみました。(CHARMLはキャラメルと読みます)キャラクターを作成する際の手助けとなれば幸いです。尚、この仕様は下記のApricotのプラットフォームとバージョンに対応するものです。  
 
 * Apricot for Windows (6.8以上)
 * Apricot for Windows Store (1.7以上)
