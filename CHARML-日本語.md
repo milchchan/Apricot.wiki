@@ -24,3 +24,11 @@ Apricotのスクリプトは全てXMLで記述されています。このスク�
 ルートタグです。必ず必要なものです。
 
 (執筆中...)
+
+### characterタグ
+
+`<script>
+<character name="アプリコたん" width="240" height="320">
+...(省略)...
+</character>
+</script>`
