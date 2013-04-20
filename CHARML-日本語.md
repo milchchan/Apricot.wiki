@@ -61,70 +61,40 @@ Apricotのスクリプトは全てXMLで記述されています。このスク�
 <character>
 </script>`
 
-sequenceタグは、キャラクターの動作の集合を記述します。また、sequenceタグの名前毎に状態をもつことも出来ます。
+sequenceタグは、キャラクターの動作の集合を記述します。また、sequenceタグの名前毎に状態をもつことも出来ます。  
+name属性はシークエンスの名前を表します。複数同じ名前がある場合は、ランダムに呼び出すシークエンスが決定されます。  
+state属性は状態を表します。この状態を表す値は呼び出された場所に限らず機能し、シークエンスの名前と一致する状態のシークエンスを実行します。一致しない場合は、state属性が未指定のシークエンスを実行します。  
+sequenceタグの名前親要素はcharacterタグ、またはsequenceタグです。  
+sequenceタグはネストすることも出来ます。sequenceタグがネストされた状態で空要素の場合は、指定されたsequenceタグを呼び出します。state属性を指定すると設定された状態で状態遷移します。指定がない場合は現在の状態を維持します。  
+上記の例では、Idle状態の時に、name属性の値がBlinkのsequenceを呼び出します。  
 
-name属性はシークエンスの名前を表します。複数同じ名前がある場合は、ランダムに呼び出すシークエンスが決定されます。
-
-state属性は状態を表します。この状態を表す値は呼び出された場所に限らず機能し、シークエンスの名前と一致する状態のシークエンスを実行します。一致しない場合は、state属性が未指定のシークエンスを実行します。
-
-sequenceタグの名前親要素はcharacterタグ、またはsequenceタグです。
-
-sequenceタグはネストすることも出来ます。
-
-sequenceタグがネストされた状態で空要素の場合は、指定されたsequenceタグを呼び出します。state属性を指定すると設定された状態で状態遷移します。指定がない場合は現在の状態を維持します。
-
-上記の例では、Idle状態の時に、name属性の値がBlinkのsequenceを呼び出します。
-
-name属性:シークエンスの名前です。sequenceタグ内にタグを含む場合は、シークエンスの名前を設定します。Apricotで予約されているname属性の値についてついては、Apricotのイベントの種類を参照して下さい。
-
+**name属性:**シークエンスの名前です。sequenceタグ内にタグを含む場合は、シークエンスの名前を設定します。Apricotで予約されているname属性の値についてついては、Apricotのイベントの種類を参照して下さい。  
 タグが空要素の場合は、呼び出すシークエンスの名前を指定します。
+**state属性:**タグが空要素の場合は、状態を設定します。sequenceタグ内にタグを含む場合は、タグが空要素時で呼び出しの際に設定した stateの文字列にマッチした場合にsequenceが実行されます。マッチしない場合は、stateが空のものが実行されます。state属性には正 規表現が使えます。
 
-state属性:タグが空要素の場合は、状態を設定します。sequenceタグ内にタグを含む場合は、タグが空要素時で呼び出しの際に設定した stateの文字列にマッチした場合にsequenceが実行されます。マッチしない場合は、stateが空のものが実行されます。state属性には正 規表現が使えます。
-
-<sequence name="Activate">
-
- <sequence name="Apricotan.StatefulTalk" state="デレ\d">
-
-   <sequence name="Apricotan.StatefulTalk" state="ツン1">
-
-     <message>べっ、別に{キャラクター}なんか好きじゃないなの！</message>
-
-     <sequence name="Apricotan.Shy" />
-
-   </sequence>
-
-   <sequence name="Apricotan.StatefulTalk" state="ツン1" />
-
- </sequence>
-
- <sequence name="Apricotan.StatefulTalk" state="ツン1">
-
-   <sequence name="Apricotan.StatefulTalk" state="ツン2">
-
-     <message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
-
-     <sequence name="Apricotan.Anger" />
-
-   </sequence>
-
-   <sequence name="Apricotan.StatefulTalk" state="ツン2" />
-
- </sequence>
-
- <sequence name="Apricotan.StatefulTalk" state="ツン2">
-
-   <message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
-
-   <sequence name="Apricotan.Anger" />
-
- </sequence>
-
- <sequence name="Apricotan.StatefulTalk" />
-
+`<sequence name="Activate">
+<sequence name="Apricotan.Talk" state="デレ\d">
+<sequence name="Apricotan.Talk" state="ツン1">
+<message>べっ、別に{キャラクター}なんか好きじゃないなの！</message>
+<sequence name="Apricotan.Shy" />
 </sequence>
+<sequence name="Apricotan.Talk" state="ツン1" />
+</sequence>
+<sequence name="Apricotan.Talk" state="ツン1">
+<sequence name="Apricotan.Talk" state="ツン2">
+<message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
+<sequence name="Apricotan.Anger" />
+</sequence>
+<sequence name="Apricotan.Talk" state="ツン2" />
+</sequence>
+<sequence name="Apricotan.Talk" state="ツン2">
+<message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
+<sequence name="Apricotan.Anger" />
+</sequence>
+<sequence name="Apricotan.Talk" />
+</sequence>`
 
-上記の例(4.5のβ2から)では、Apricotan.StatefulTalkシークエンスの状態(state)が「デレ1」、「デレ2」、「ツン1」、「ツン2」という4つある場合を想定しています。
-
-Apricotan.StatefulTalkシークエンスの状態が「デレ1」または「デレ2」の場合に、このsequenceタグが実行されると「デ レ\d」のシークエンスを実行後、「ツン1」に状態が遷移します。「ツン1」の場合は、「ツン1」のシークエンスを実行後、「ツン2」に状態が遷移しま す。「ツン2」の場合は「ツン2」の状態を維持します。
+上記の例(4.5のβ2から)では、Apricotan.Talkシークエンスの状態(state)が「デレ1」、「デレ2」、「ツン1」、「ツン2」という4つある場合を想定しています。  
+Apricotan.Talkシークエンスの状態が「デレ1」または「デレ2」の場合に、このsequenceタグが実行されると「デ レ\d」のシークエンスを実行後、「ツン1」に状態が遷移します。「ツン1」の場合は、「ツン1」のシークエンスを実行後、「ツン2」に状態が遷移しま す。「ツン2」の場合は「ツン2」の状態を維持します。
 
 (執筆中...)
