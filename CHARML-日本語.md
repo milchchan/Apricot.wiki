@@ -50,7 +50,7 @@ Apricotのスクリプトは全てXMLで記述されています。このスク�
 
 ### sequenceタグ
 
-'<script>
+`<script>
 <character name="アプリコたん" width="240" height="320">
 <sequence name="Blink>
 ...(省略)...
@@ -59,7 +59,7 @@ Apricotのスクリプトは全てXMLで記述されています。このスク�
 <sequence name="Blink" />
 </sequence>
 <character>
-</script>'
+</script>`
 
 sequenceタグは、キャラクターの動作の集合を記述します。また、sequenceタグの名前毎に状態をもつことも出来ます。
 
