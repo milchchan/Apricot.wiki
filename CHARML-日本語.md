@@ -73,26 +73,26 @@ sequenceタグはネストすることも出来ます。sequenceタグがネス�
 **state属性:**タグが空要素の場合は、状態を設定します。sequenceタグ内にタグを含む場合は、タグが空要素時で呼び出しの際に設定した stateの文字列にマッチした場合にsequenceが実行されます。マッチしない場合は、stateが空のものが実行されます。state属性には正 規表現が使えます。
 
     <sequence name="Activate">
-<sequence name="Apricotan.Talk" state="デレ\d">
-<sequence name="Apricotan.Talk" state="ツン1">
-<message>べっ、別に{キャラクター}なんか好きじゃないなの！</message>
-<sequence name="Apricotan.Shy" />
-</sequence>
-<sequence name="Apricotan.Talk" state="ツン1" />
-</sequence>
-<sequence name="Apricotan.Talk" state="ツン1">
-<sequence name="Apricotan.Talk" state="ツン2">
-<message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
-<sequence name="Apricotan.Anger" />
-</sequence>
-<sequence name="Apricotan.Talk" state="ツン2" />
-</sequence>
-<sequence name="Apricotan.Talk" state="ツン2">
-<message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
-<sequence name="Apricotan.Anger" />
-</sequence>
-<sequence name="Apricotan.Talk" />
-</sequence>`
+    <sequence name="Apricotan.Talk" state="デレ\d">
+    <sequence name="Apricotan.Talk" state="ツン1">
+    <message>べっ、別に{キャラクター}なんか好きじゃないなの！</message>
+    <sequence name="Apricotan.Shy" />
+    </sequence>
+    <sequence name="Apricotan.Talk" state="ツン1" />
+    </sequence>
+    <sequence name="Apricotan.Talk" state="ツン1">
+    <sequence name="Apricotan.Talk" state="ツン2">
+    <message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
+    <sequence name="Apricotan.Anger" />
+    </sequence>
+    <sequence name="Apricotan.Talk" state="ツン2" />
+    </sequence>
+    <sequence name="Apricotan.Talk" state="ツン2">
+    <message>べっ、別に{キャラクター}なんか好きじゃないなのっ！</message>
+    <sequence name="Apricotan.Anger" />
+    </sequence>
+    <sequence name="Apricotan.Talk" />
+    </sequence>
 
 上記の例(4.5のβ2から)では、Apricotan.Talkシークエンスの状態(state)が「デレ1」、「デレ2」、「ツン1」、「ツン2」という4つある場合を想定しています。  
 Apricotan.Talkシークエンスの状態が「デレ1」または「デレ2」の場合に、このsequenceタグが実行されると「デ レ\d」のシークエンスを実行後、「ツン1」に状態が遷移します。「ツン1」の場合は、「ツン1」のシークエンスを実行後、「ツン2」に状態が遷移しま す。「ツン2」の場合は「ツン2」の状態を維持します。
