@@ -72,7 +72,7 @@ sequenceタグはネストすることも出来ます。sequenceタグがネス�
 タグが空要素の場合は、呼び出すシークエンスの名前を指定します。
 **state属性:**タグが空要素の場合は、状態を設定します。sequenceタグ内にタグを含む場合は、タグが空要素時で呼び出しの際に設定した stateの文字列にマッチした場合にsequenceが実行されます。マッチしない場合は、stateが空のものが実行されます。state属性には正 規表現が使えます。
 
-`<sequence name="Activate">
+    <sequence name="Activate">
 <sequence name="Apricotan.Talk" state="デレ\d">
 <sequence name="Apricotan.Talk" state="ツン1">
 <message>べっ、別に{キャラクター}なんか好きじゃないなの！</message>
