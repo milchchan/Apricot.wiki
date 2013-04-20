@@ -75,8 +75,8 @@ sequenceタグはネストすることも出来ます。sequenceタグがネス�
     <sequence name="Activate">
       <sequence name="Apricotan.Talk" state="デレ\d">
         <sequence name="Apricotan.Talk" state="ツン1">
-        <message>べっ、別に{キャラクター}なんか好きじゃないなの！</message>
-        <sequence name="Apricotan.Shy" />
+          <message>べっ、別に{キャラクター}なんか好きじゃないなの！</message>
+          <sequence name="Apricotan.Shy" />
         </sequence>
         <sequence name="Apricotan.Talk" state="ツン1" />
       </sequence>
