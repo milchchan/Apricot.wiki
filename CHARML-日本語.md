@@ -50,16 +50,16 @@ Apricotのスクリプトは全てXMLで記述されています。このスク�
 
 ### sequenceタグ
 
-`<script>
-<character name="アプリコたん" width="240" height="320">
-<sequence name="Blink>
-...(省略)...
-</sequence>
-<sequence name="Idle">
-<sequence name="Blink" />
-</sequence>
-<character>
-</script>`
+    <script>
+      <character name="アプリコたん" width="240" height="320">
+        <sequence name="Blink>
+          ...(省略)...
+        </sequence>
+        <sequence name="Idle">
+          <sequence name="Blink" />
+        </sequence>
+      <character>
+    </script>
 
 sequenceタグは、キャラクターの動作の集合を記述します。また、sequenceタグの名前毎に状態をもつことも出来ます。  
 name属性はシークエンスの名前を表します。複数同じ名前がある場合は、ランダムに呼び出すシークエンスが決定されます。  
