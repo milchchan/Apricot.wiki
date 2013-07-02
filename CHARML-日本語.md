@@ -97,4 +97,71 @@ sequenceタグはネストすることも出来ます。sequenceタグがネス�
 上記の例では、Apricotan.Talkシークエンスの状態(state)が「デレ1」、「デレ2」、「ツン1」、「ツン2」という4つある場合を想定しています。  
 Apricotan.Talkシークエンスの状態が「デレ1」または「デレ2」の場合に、このsequenceタグが実行されると「デ レ\d」のシークエンスを実行後、「ツン1」に状態が遷移します。「ツン1」の場合は、「ツン1」のシークエンスを実行後、「ツン2」に状態が遷移しま す。「ツン2」の場合は「ツン2」の状態を維持します。
 
+### messageタグ
+
+バルーンに表示されるテキストを設定します。親要素はsequenceタグです。
+
+**speed属性:** メッセージスピードを設定します。単位は文字数/秒です。(デフォルト値:50)
+**duration属性:** バルーンの表示している時間を設定します。5.6から、hh:mm:ss形式で指定します。デフォルト値は5秒(00:00:05)です。
+
+### motionタグ
+
+    <script>
+     <character name="アプリコたん" width="240" height="320">
+       <sequence name="Start">
+         <motion loop="False" fps="10" z-index="1" iterations="30">
+           <image x="10" y="20">Images\Apricotan-Face-02.png</image>
+         </motion>
+         <motion loop="False" fps="10" z-index="1">
+           <image x="10" y="20">Images\Apricotan-Face-01.png</image>
+         </motion>
+       </sequence>
+       ...(省略)...
+     <character>
+    </script>
+
+キャラクターの動きを定義します。motionタグには画像の並び順を設定します。
+パラパラ漫画のコマの集まりのようなものです。
+z-indexの値が同じmotionタグがある場合は、上のmotionタグから順に処理されます。
+imageタグを子に持ちます。親要素はsequenceタグです。
+着せ替えを使用するには、type属性を設定して下さい。
+
+loop属性:Trueの時、レイヤー(z-index)が上書きされるまでループします。(省略可。省略時False。)
+type属性:着せ替えを使用する場合に、着せ替えのメニューに表示する名前を設定します。(省略可)
+fps属性:FPS値を設定します。
+z-index属性:レイヤーを設定します。整数値が入ります。
+iterations属性:繰り返し回数を設定します。繰り返しを設定することにより、その回数分繰り返すことが出来ます。
+
+    <sequence name="Sample">
+     <motion fps="30" z-index="1" iterations="2">
+       <image>Animation01.png</image>
+       <image>Animation02.png</image>
+     </motion>
+    </sequence>
+
+上記のXMLは、
+
+    <sequence name="Sample">
+     <motion fps="30" z-index="1">
+       <image>Animation01.png</image>
+       <image>Animation02.png</image>
+       <image>Animation01.png</image>
+       <image>Animation02.png</image>
+     </motion>
+    </sequence>
+
+と、同じ実行結果になります。
+
+    <sequence name="Sample">
+     <motion fps=>"30" z-index="1" iterations="2">
+       <image>Animation01.png</image>
+       <image>Animation02.png</image>
+     </motion>
+     <motion fps="10" z-index="1" iterations="3">
+       <image>Animation02.png</image>
+     </motion>
+    </sequence>
+
+待機しているように見せるには、3秒間同じ画像を表示するXMLを上記のようにfps属性とiterations属性を記述します。
+
 (執筆中...)
