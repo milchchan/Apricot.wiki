@@ -48,6 +48,8 @@ Apricotのスクリプトは全てXMLで記述されています。このスク�
 バルーンのx座標上の位置は、(width属性の値 - origin-x属性の値) / 2になります。  
 バルーンのy座標上の位置は、origin-y属性の値と後述するimageタグのy属性の値から決定されます。バルーンのy座標の位置を50ピクセル下へ移動させる場合は、origin-y属性に50を設定し、全てのimageタグのy属性の値から50を引いた値にします。  
 
+![バルーンの表示位置](http://www.apricotan.net/wp-content/uploads/Apricot-CHARML.png)
+
 ### sequenceタグ
 
     <script>
