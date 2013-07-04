@@ -222,33 +222,33 @@ imageタグを子に持ちます。親要素はsequenceタグです。
 **iterations属性:** 繰り返し回数を設定します。繰り返しを設定することにより、その回数分繰り返すことが出来ます。
 
     <sequence name="Sample">
-     <motion fps="30" z-index="1" iterations="2">
-       <image>Animation01.png</image>
-       <image>Animation02.png</image>
-     </motion>
+      <motion fps="30" z-index="1" iterations="2">
+        <image>Animation01.png</image>
+        <image>Animation02.png</image>
+      </motion>
     </sequence>
 
 上記のXMLは、
 
     <sequence name="Sample">
-     <motion fps="30" z-index="1">
-       <image>Animation01.png</image>
-       <image>Animation02.png</image>
-       <image>Animation01.png</image>
-       <image>Animation02.png</image>
-     </motion>
+      <motion fps="30" z-index="1">
+        <image>Animation01.png</image>
+        <image>Animation02.png</image>
+        <image>Animation01.png</image>
+        <image>Animation02.png</image>
+      </motion>
     </sequence>
 
 と、同じ実行結果になります。
 
     <sequence name="Sample">
-     <motion fps=>"30" z-index="1" iterations="2">
-       <image>Animation01.png</image>
-       <image>Animation02.png</image>
-     </motion>
-     <motion fps="10" z-index="1" iterations="3">
-       <image>Animation02.png</image>
-     </motion>
+      <motion fps=>"30" z-index="1" iterations="2">
+        <image>Animation01.png</image>
+        <image>Animation02.png</image>
+      </motion>
+      <motion fps="10" z-index="1" iterations="3">
+        <image>Animation02.png</image>
+      </motion>
     </sequence>
 
 待機しているように見せるには、3秒間同じ画像を表示するXMLを上記のようにfps属性とiterations属性を記述します。
