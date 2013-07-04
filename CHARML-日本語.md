@@ -1,5 +1,6 @@
 ### 概要
-Apricot でキャラクターを作るためのキャラクター記述言語、CHARML (Character Markup Language)の仕様をまとめてみました。(CHARMLはキャラメルと読みます)キャラクターを作成する際の手助けとなれば幸いです。尚、この仕様は下記のApricotのプラットフォームとバージョンに対応するものです。  
+Apricot でキャラクターを作るためのキャラクター記述言語、CHARML (Character Markup Language)の仕様です。(CHARMLはキャラメルと読みます)  
+尚、この仕様は下記のApricotのプラットフォームとバージョンに対応するものです。  
 
 * Apricot for Windows (6.8以上)
 * Apricot for Windows Store (1.7以上)
@@ -204,19 +205,9 @@ RSS/Atomフィードを取得後、新着のエントリーがあった時に呼
 
 ### motionタグ
 
-    <script>
-     <character name="アプリコたん" width="240" height="320">
-       <sequence name="Start">
-         <motion loop="False" fps="10" z-index="1" iterations="30">
-           <image x="10" y="20">Images\Apricotan-Face-02.png</image>
-         </motion>
-         <motion loop="False" fps="10" z-index="1">
-           <image x="10" y="20">Images\Apricotan-Face-01.png</image>
-         </motion>
-       </sequence>
-       ...(省略)...
-     <character>
-    </script>
+    <motion fps="10" z-index="1" iterations="30">
+      <image x="10" y="20">Images\Apricotan-Face-02.png</image>
+    </motion>
 
 キャラクターの動きを定義します。motionタグには画像の並び順を設定します。
 パラパラ漫画のコマの集まりのようなものです。
@@ -264,6 +255,8 @@ imageタグを子に持ちます。親要素はsequenceタグです。
 
 ### imageタグ
 
+    <image x="10" y="20">Images\Apricotan-Face-02.png</image>
+
 画像ファイルのパスを設定します。親要素はmotionタグです。
 画像ファイルは、PNG推奨です。
 
@@ -274,6 +267,8 @@ imageタグを子に持ちます。親要素はsequenceタグです。
 **opacity属性:** 画像のアルファ値を0から1までで設定します。0で透明になります。1が不透明になります。(省略可)  
 
 ### soundタグ
+
+    <sound>Sounds\Alert.wav</sound>
 
 音声ファイルのパスを設定します。親要素はsequenceタグです。
 音声ファイルは、WAVEフォーマットです。
