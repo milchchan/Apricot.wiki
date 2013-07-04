@@ -6,7 +6,7 @@ Apricot でキャラクターを作るためのキャラクター記述言語、
 * Apricot for Windows Store (1.7以上)
 * Apricot for iOS (2.1.1以上)
 
-Apricotのスクリプトは全てXMLで記述されています。このスクリプトで使用できるタグは、現在8個あります。
+Apricotのスクリプトは全てXMLで記述します。なので、HTMLを編集するように記述することが出来ます。このスクリプトで使用できるタグは、現在8個あります。
 
 * script
 * character
