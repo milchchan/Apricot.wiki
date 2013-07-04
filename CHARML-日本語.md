@@ -268,7 +268,7 @@ imageタグを子に持ちます。親要素はsequenceタグです。
 
 ### soundタグ
 
-    <sound>Sounds\Alert.wav</sound>
+    <sound>Sounds\alert\alert_001.wav</sound>
 
 音声ファイルのパスを設定します。親要素はsequenceタグです。
 音声ファイルは、WAVEフォーマットです。
