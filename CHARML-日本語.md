@@ -27,11 +27,11 @@ Apricotのスクリプトは全てXMLで記述されています。このスク�
 
 ### characterタグ
 
-`<script>
-<character name="アプリコたん" width="240" height="320">
-...(省略)...
-</character>
-</script>`
+    <script>
+      <character name="アプリコたん" width="240" height="320">
+      ...(省略)...
+      </character>
+    </script>
 
 キャラクターを定義します。1個以上必要です。親要素はscriptタグです。  
 キャラクターを複数表示させる場合は、キャラクター分のcharacterタグを用意します。  
