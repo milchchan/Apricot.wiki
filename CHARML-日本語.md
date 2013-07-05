@@ -227,7 +227,27 @@ RSS/Atomフィードを取得後、新着のエントリーがあった時に呼
 
 ユーザーが入力したテキストが、感謝を示すものに分類された場合に呼び出されます。
 
+##### 好感度に関する機能
 
+好感度の対応に必要なsequenceタグのname属性は、Likeです。
+状態には好感度(数値)が設定されるので、必要であればstate属性を使って正規表現でフィルタリングします。
+尚、好感度が設定されるイベントは、開始時から設定されるわけではありませんのでご注意ください。
+
+**Like**
+
+    <sequence name="Like" state="^[1-9]$">
+      <sequence name="追加の表情">
+        <!--Apricotan.TryUnlockというsequenceに1という状態を設定します-->
+        <sequence name="Apricotan.TryUnlock" state="1">
+          <sequence name="Apricotan.NOP" />
+        </sequence>
+        <sequence name="Apricotan.TryUnlock" state="1" />
+      </sequence>
+      <sequence name="追加の表情" />
+    </sequence>
+
+好感度が更新された場合に呼び出されます。
+ダッシュボードなどで好感度を上げることで解除できる実績名を表示するには、name属性がLikeのsequenceタグの子要素にsequenceタグを挿入し、name属性に実績名を入れます。
 
 ### messageタグ
 
