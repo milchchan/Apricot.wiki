@@ -6,6 +6,6 @@ Frequently Asked Questions
 * [English](wiki/FAQ-English "FAQ English")
 
 ### CHARML
-キャラクター記述言語(Character Markup Language)、CHARML(キャラメルと読みます)の仕様  
+キャラクター記述言語(Character Markup Language)、CHARMLの仕様(CHARMLはキャラメルと読みます)。  
 
 * [日本語](wiki/CHARML-日本語 "FAQ 日本語")
