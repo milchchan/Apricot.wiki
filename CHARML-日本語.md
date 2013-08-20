@@ -249,6 +249,30 @@ RSS/Atomフィードを取得後、新着のエントリーがあった時に呼
 好感度が更新された場合に呼び出されます。
 ダッシュボードなどで好感度を上げることで解除できる実績名を表示するには、name属性がLikeのsequenceタグの子要素にsequenceタグを挿入し、name属性に実績名を入れます。
 
+##### 天気
+
+現在の天気に対応に必要なsequenceタグのname属性は、Weatherです。
+状態には現在の天気の状態が設定されるので、必要であればstate属性を使って正規表現でフィルタリングします。
+尚、天気に関するイベントは、開始時から設定されるわけではありませんのでご注意ください。
+
+状態(State)一覧
+* Thunderstorm
+* Drizzle
+* Rain
+* Snow
+* Mist
+* Smoke
+* Haze
+* Dust
+* Fog
+* Sunny
+* Clear
+* Cloudy
+* Overcast
+* Tornado
+* Windy
+* Hail
+
 ### messageタグ
 
     <message speed="50" duration="00:00:03">お前のかーちゃんCOBOLプログラマー！</message>
