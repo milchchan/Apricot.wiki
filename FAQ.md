@@ -92,8 +92,8 @@ Ctrlキーを押しながらキャラクターを左方向に動かすと、反�
 
 ### 16. キャラクターが画面外にでた場合は？
 1. 「Apricot.exe.config」中で、下のような箇所を見つけ出します。  
-`<add key="Left" value="**_数値_**" />`  
-`<add key="Top" value="**_数値_**" />` 
+`<add key="Left" value="_数値_" />`  
+`<add key="Top" value="_数値_" />` 
 2. 下記のように書き換えて起動してください。
 例: フォントを"Arial"に変更  
 `<add key="Left" value="" />`  
