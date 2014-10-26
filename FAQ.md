@@ -94,7 +94,7 @@ Ctrlキーを押しながらキャラクターを左方向に動かすと、反�
 1. 「Apricot.exe.config」中で、下のような箇所を見つけ出します。  
 `<add key="Left" value="<数値>" />`  
 `<add key="Top" value="<数値>" />` 
-2. 下記のように書き換えて起動してください。
+2. 下記のように書き換えて起動してください。  
 `<add key="Left" value="" />`  
 `<add key="Top" value="" />` 
 
