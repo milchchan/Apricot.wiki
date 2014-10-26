@@ -95,7 +95,6 @@ Ctrlキーを押しながらキャラクターを左方向に動かすと、反�
 `<add key="Left" value="<数値>" />`  
 `<add key="Top" value="<数値>" />` 
 2. 下記のように書き換えて起動してください。
-例: フォントを"Arial"に変更  
 `<add key="Left" value="" />`  
 `<add key="Top" value="" />` 
 
