@@ -285,19 +285,18 @@ The name attribute of the sequence elements necessary to correspond to the curre
 
 ### message element
 
-    <message lang="en" speed="50" duration="00:00:03">Your mom is a COBOL programmer!</message>
+    <message speed="50" duration="00:00:03">This is a message!</message>
 
 The message element represents a text to be displayed inside the balloon.
 
 **Attributes**:
 
 **speed**: sets the message speed.  The unit is the number of characters per sec. (default: 50)  
-**duration**: appearance time of the balloon in hh:mm:ss format.  (default: 00:00:05, i.e. 5 seconds)  
-**lang**: two-character [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) language code. (default: "ja")  
+**duration**: appearance time of the balloon in hh:mm:ss format.  (default: 00:00:05, i.e. 5 seconds)   
 
 ### break element
 
-    <message speed="50" duration="00:00:03">Your mom is<break />a COBOL programmer!</message>
+    <message speed="50" duration="00:00:03">This<break />is a message!</message>
 
 The break element represents a new line in the text that appears in the balloon.
 
