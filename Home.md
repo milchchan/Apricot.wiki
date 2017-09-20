@@ -1,5 +1,5 @@
 ### FAQ
-Frequently Asked Questions.  
+Frequently asked questions.  
 よくある質問  
 
 * [English](wiki/FAQ-English "FAQ English")
