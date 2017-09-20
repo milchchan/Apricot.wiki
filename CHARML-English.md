@@ -52,7 +52,7 @@ All coordinates and dimensions are in display pixels. Coordinates are relative t
 
 **Adjusting display position of the balloon:**
 
-![The indication location of the balloon.](http://www.apricotan.net/wp-content/uploads/Apricot-CHARML.png)
+![The indication location of the balloon.](http://www.kawatan.net/wp-content/uploads/Apricot-CHARML.png)
 
 x-coordinate of the balloon = (width attribute + origin-x attribute) / 2.  
 y-coordinate of the balloon is determined from value of the y attribute of image element, which will be described later, plus value of origin-y attribute.  
