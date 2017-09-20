@@ -7,7 +7,7 @@ Frequently Asked Questions.
 * [日本語](wiki/FAQ-日本語 "FAQ 日本語")
 
 ### CHARML
-Specifications for **Char**acter **M**arkup **L**anguage (CHARML, /ˈkærəmɛl/) to create a character.  
+Specifications for **Char**acter **M**arkup **L**anguage (CHARML, reads as caramel) to create a character.  
 キャラクター記述言語**Char**acter **M**arkup **L**anguage (CHARML, キャラメルと読みます)の仕様。  
 
 * [English](wiki/CHARML-English "CHARML English")
