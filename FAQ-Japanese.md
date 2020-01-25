@@ -106,3 +106,5 @@ Gmailの新着メールを通知させるには、Gmail用のスクリプトを�
 
 ### 18. Twitterのつぶやきを通知させるには？
 キャラクターを右クリックして表示されるコンテキストメニューから、「Twitter」→「サインイン」を選択し、あとは表示される指示に従ってください。
+
+![omaru](https://user-images.githubusercontent.com/246691/73124644-fa225680-3fe0-11ea-92d7-14a700ed3afe.png)
