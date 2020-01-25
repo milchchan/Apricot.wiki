@@ -1,1 +1,0 @@
-![omaru](https://user-images.githubusercontent.com/246691/73123892-49b05480-3fd8-11ea-959b-9b64c107f675.png)
