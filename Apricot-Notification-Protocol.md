@@ -113,3 +113,7 @@ finally {
 ```sh
 > .\Send-ObjectToApricot.ps1 @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}}))
 ```
+or
+```sh
+> -ExecutionPolicy Unrestricted Send-ObjectToApricot.ps1 @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}}))
+```
