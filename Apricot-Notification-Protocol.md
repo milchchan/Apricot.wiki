@@ -110,3 +110,6 @@ finally {
     $jsonWriter.Close()
 }
 ```
+```sh
+> .\Send-ObjectToApricot.ps1 @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}}))
+```
