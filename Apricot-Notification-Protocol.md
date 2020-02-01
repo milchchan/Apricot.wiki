@@ -91,7 +91,7 @@ if ($args.length -gt 0) {
 }
 
 if (-not $rootElement.HasChildNodes) {
-    Write-Output("`nUsage: {0} [object] (e.g. {0} @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}}))`n" -f (Split-Path -Leaf $PSCommandPath))
+    Write-Output("`nUsage: {0} [object] (e.g. {0} @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}})`n" -f (Split-Path -Leaf $PSCommandPath))
 
     exit
 }
@@ -111,9 +111,5 @@ finally {
 }
 ```
 ```sh
-> .\Send-ObjectToApricot.ps1 @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}}))
-```
-or
-```sh
-> -ExecutionPolicy Unrestricted Send-ObjectToApricot.ps1 @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}}))
+> .\Send-ObjectToApricot.ps1 @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}})
 ```
