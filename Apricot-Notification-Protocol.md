@@ -111,5 +111,5 @@ finally {
 }
 ```
 ```sh
-> .\Send-ObjectToApricot.ps1 @(@{{title='MILCHCHAN.COM';resource='https://milchchan.com/'}})
+> .\Send-ObjectToApricot.ps1 @(@{title='MILCHCHAN.COM';resource='https://milchchan.com/'})
 ```
