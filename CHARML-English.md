@@ -373,3 +373,5 @@ All coordinates and dimensions are in display pixels. Coordinates are relative t
 
 The sound element represents a sound. Its content equals path to the sound.
 The parent element is sequence element. It is recommended to use WAVE format. The path format depends on the environment. In case of ZIP format, that is supported by the Windows version 7.0 or higher or Windows Store app, directory is represented by a slash `/`.
+
+![omaru](https://user-images.githubusercontent.com/246691/73124644-fa225680-3fe0-11ea-92d7-14a700ed3afe.png)
