@@ -1,4 +1,4 @@
-![Header](https://user-images.githubusercontent.com/246691/73124048-e9baad80-3fd9-11ea-9b79-62ab00858751.png)
+![Header](https://user-images.githubusercontent.com/246691/149443218-0a299598-eb7e-44bf-b3b1-6e16cf37ae8b.png)
 
 ### FAQ
 Frequently asked questions.  
