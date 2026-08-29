@@ -16,5 +16,6 @@ Specifications for **Char**acter **M**arkup **L**anguage (CHARML, reads as caram
 * [日本語](wiki/CHARML-Japanese "CHARML 日本語")
 
 ### JAM
+JSONで記述されたキャラクターファイル**J**SON **A**vatar **M**anifest (JAM, ジャムと読みます)の仕様。 
 
 * [日本語](wiki/JAM-Japanese "JAM 日本語")
