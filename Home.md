@@ -14,3 +14,7 @@ Specifications for **Char**acter **M**arkup **L**anguage (CHARML, reads as caram
 
 * [English](wiki/CHARML-English "CHARML English")
 * [日本語](wiki/CHARML-Japanese "CHARML 日本語")
+
+### JAM
+
+* [日本語](wiki/JAM-Japanese "JAM 日本語")
